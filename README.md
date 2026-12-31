@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/YOGESH-BVCOE29/leetcodecpp/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/YOGESH-BVCOE29/leetcodecpp/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/YOGESH-BVCOE29/leetcodecpp/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/YOGESH-BVCOE29/leetcodecpp/tree/master/0204-count-primes) |
 ## Recursion
